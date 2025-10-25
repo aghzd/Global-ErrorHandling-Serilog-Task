@@ -4,6 +4,6 @@ namespace Repository.Repositories.Interfaces
 {
     public interface ICityRepository : IBaseRepository<City>
     {
-
+        Task<IEnumerable<City>> Search(string search);
     }
 }
