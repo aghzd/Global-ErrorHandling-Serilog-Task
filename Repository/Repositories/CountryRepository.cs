@@ -14,7 +14,7 @@ namespace Repository.Repositories
             _context = context;
         }
 
-        public  async Task<IEnumerable<Country>> Search(string search)
+        public  async Task<IEnumerable<Country>> SearchAsync(string search)
         {
             return await _context.Countries
                 .Where(c => c.Name.Contains(search))

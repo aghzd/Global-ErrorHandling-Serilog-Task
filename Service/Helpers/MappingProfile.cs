@@ -11,9 +11,11 @@ namespace Service.Helpers
         {
             CreateMap<CountryCreateDto,Country>();
             CreateMap<Country, CountryDto>();
+            CreateMap<CountryEditDto, Country>();
 
             CreateMap<CityCreateDto, City>();
             CreateMap<City, CityDto>();
+            CreateMap<CityEditDto, City>();
         }
     }
 }

@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\PB104\\API\\GlobalErrorHandling-Serilog-Task\\GlobalErrorHandling-Serilog-Task\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74C9C843-B122-465C-85C5-B4DA066F1643}|..\\Service\\Service.csproj|c:\\users\\user\\desktop\\pb104\\api\\globalerrorhandling-serilog-task\\service\\services\\countryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C9C843-B122-465C-85C5-B4DA066F1643}|..\\Service\\Service.csproj|c:\\users\\user\\desktop\\pb104\\api\\globalerrorhandling-serilog-task\\service\\services\\cityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C9C843-B122-465C-85C5-B4DA066F1643}|..\\Service\\Service.csproj|c:\\users\\user\\desktop\\pb104\\api\\globalerrorhandling-serilog-task\\service\\services\\interfaces\\icityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74C9C843-B122-465C-85C5-B4DA066F1643}|..\\Service\\Service.csproj|c:\\users\\user\\desktop\\pb104\\api\\globalerrorhandling-serilog-task\\service\\services\\interfaces\\icountryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 323,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -18,6 +31,58 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CountryService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\GlobalErrorHandling-Serilog-Task\\Service\\Services\\CountryService.cs",
+              "RelativeDocumentMoniker": "..\\Service\\Services\\CountryService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\GlobalErrorHandling-Serilog-Task\\Service\\Services\\CountryService.cs*",
+              "RelativeToolTip": "..\\Service\\Services\\CountryService.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwDQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:18:28.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICountryService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\GlobalErrorHandling-Serilog-Task\\Service\\Services\\Interfaces\\ICountryService.cs",
+              "RelativeDocumentMoniker": "..\\Service\\Services\\Interfaces\\ICountryService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\GlobalErrorHandling-Serilog-Task\\Service\\Services\\Interfaces\\ICountryService.cs",
+              "RelativeToolTip": "..\\Service\\Services\\Interfaces\\ICountryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:16:25.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CityService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\GlobalErrorHandling-Serilog-Task\\Service\\Services\\CityService.cs",
+              "RelativeDocumentMoniker": "..\\Service\\Services\\CityService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\GlobalErrorHandling-Serilog-Task\\Service\\Services\\CityService.cs",
+              "RelativeToolTip": "..\\Service\\Services\\CityService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:38:56.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICityService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\GlobalErrorHandling-Serilog-Task\\Service\\Services\\Interfaces\\ICityService.cs",
+              "RelativeDocumentMoniker": "..\\Service\\Services\\Interfaces\\ICityService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\GlobalErrorHandling-Serilog-Task\\Service\\Services\\Interfaces\\ICityService.cs",
+              "RelativeToolTip": "..\\Service\\Services\\Interfaces\\ICityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:38:36.197Z",
+              "EditorCaption": ""
             }
           ]
         },

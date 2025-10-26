@@ -1,0 +1,97 @@
+[
+  {
+    "ContainingType": "GlobalErrorHandling_Serilog_Task.Controllers.Admin.CityController",
+    "Method": "Create",
+    "RelativePath": "api/admin/City/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Service.DTOs.City.CityCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GlobalErrorHandling_Serilog_Task.Controllers.Admin.CityController",
+    "Method": "Delete",
+    "RelativePath": "api/admin/City/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GlobalErrorHandling_Serilog_Task.Controllers.Admin.CityController",
+    "Method": "Edit",
+    "RelativePath": "api/admin/City/Edit/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Service.DTOs.City.CityEditDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GlobalErrorHandling_Serilog_Task.Controllers.Admin.CityController",
+    "Method": "GetAll",
+    "RelativePath": "api/admin/City/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GlobalErrorHandling_Serilog_Task.Controllers.Client.CityController",
+    "Method": "GetById",
+    "RelativePath": "api/City/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GlobalErrorHandling_Serilog_Task.Controllers.Client.CityController",
+    "Method": "Search",
+    "RelativePath": "api/City/Search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

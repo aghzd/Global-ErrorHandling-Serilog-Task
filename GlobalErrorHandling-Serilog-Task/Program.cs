@@ -3,6 +3,9 @@ using FluentValidation;
 using Microsoft.EntityFrameworkCore;
 using Repository.Data;
 using Service.Helpers;
+using Repository;
+using Service;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -20,6 +23,10 @@ builder.Services.AddFluentValidationAutoValidation();
 builder.Services.AddValidatorsFromAssemblies(AppDomain.CurrentDomain.GetAssemblies());
 
 builder.Services.AddAutoMapper(typeof(MappingProfile).Assembly);
+
+builder.Services.AddRepositoryLayer();
+builder.Services.AddServiceLayer();
+
 
 var app = builder.Build();
 
