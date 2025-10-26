@@ -14,6 +14,11 @@ namespace Repository.Repositories
             _context = context;
         }
 
+        public async Task<bool> IsTrueCountryAsync(int id)
+        {
+            return await _context.Countries.AnyAsync(c => c.Id == id);
+        }
+
         public  async Task<IEnumerable<Country>> SearchAsync(string search)
         {
             return await _context.Countries

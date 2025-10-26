@@ -10,15 +10,21 @@ namespace Service.Services
     public class CityService : ICityService
     {
         private readonly ICityRepository _cityRepository;
+        private readonly ICountryRepository _countryRepository;
         private readonly IMapper _mapper;
-        public CityService(ICityRepository cityRepository, IMapper mapper)
+        public CityService(ICityRepository cityRepository,
+                           IMapper mapper,
+                           ICountryRepository countryRepository)
         {
             _cityRepository = cityRepository;
             _mapper = mapper;
+            _countryRepository = countryRepository;
         }
         public async Task CreateAsync(CityCreateDto model)
         {
-             await _cityRepository.CreateAsync(_mapper.Map<City>(model));
+            if (!await _countryRepository.IsTrueCountryAsync(model.CountryId))
+                throw new NotFoundException("Country not found");
+            await _cityRepository.CreateAsync(_mapper.Map<City>(model));
         }
 
         public async Task DeleteAsync(int id)
@@ -32,6 +38,8 @@ namespace Service.Services
         {
             var city = await _cityRepository.GetByIdAsync(id);
             if (city == null) throw new NotFoundException("City not found");
+            if (!await _countryRepository.IsTrueCountryAsync(model.CountryId))
+                throw new NotFoundException("Country not found");
             await _cityRepository.EditAsync(_mapper.Map(model,city));
         }
 

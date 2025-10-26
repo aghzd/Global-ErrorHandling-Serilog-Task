@@ -18,8 +18,15 @@ namespace GlobalErrorHandling_Serilog_Task.Controllers.Admin
         [HttpPost]
         public async Task<IActionResult> Create([FromBody] CityCreateDto request)
         {
-            await _cityService.CreateAsync(request);
-            return CreatedAtAction(nameof(Create), "Created Succesfully");
+            try
+            {
+                await _cityService.CreateAsync(request);
+                return CreatedAtAction(nameof(Create), "Created Succesfully");
+            }
+            catch (Exception ex)
+            {
+                return NotFound(ex.Message);
+            }
         }
         [HttpGet]
         public async Task<IActionResult> GetAll()
